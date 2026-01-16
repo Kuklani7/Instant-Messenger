@@ -1,0 +1,7 @@
+RESQME – Secure Emergency Messaging Device
+
+RESQME is a secure messaging application designed to provide reliable communication during emergencies, especially in low-bandwidth or unstable network conditions. The project focuses on enabling users to send and receive critical messages when traditional communication systems may be unavailable or unreliable. RESQME ensures message confidentiality and integrity through structured packet-based communication, validation checks, and efficient encoding and decoding mechanisms.
+
+The system is optimized for speed and reliability, making it suitable for time-sensitive situations such as natural disasters, power outages, or remote-area emergencies. By minimizing data overhead and enforcing strict protocol rules, RESQME can operate effectively even on constrained devices and networks.
+
+This project demonstrates strong principles of systems programming, including memory management, data serialization, and protocol design. Overall, RESQME showcases how secure, lightweight messaging solutions can play a vital role in emergency response scenarios, helping users stay connected and share essential information when it matters most.
